@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lingkar Lestari — Versi Cetak</title>
+
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap -->
+<link href="assets/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link href="assets/style.css" rel="stylesheet" />
+<link rel="icon" type="image/x-icon" href="assets/hand-heart.png">
+
+
+
+
+<style>.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.mt{margin-top:20px}.box{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px #0000000f}.box ul{padding-left:18px}.ph{aspect-ratio:4/3;border-radius:18px;overflow:hidden}.cover{aspect-ratio:3/4;margin-bottom:12px}.ph img{width:100%;height:100%;object-fit:cover}figcaption{text-align:center;font-size:13px;margin-top:8px}.big{display:block;font-size:30px;font-weight:700}.bar{display:grid;grid-template-columns:40% 1fr 42px;gap:10px;align-items:center;font-size:14px;margin-bottom:8px}.bar i{height:10px;background:#0000000f;border-radius:5px;overflow:hidden}.bar i::after{content:"";display:block;height:100%;width:var(--v);background:currentColor;opacity:.65}.scroll{overflow-x:auto;background:#fff;border-radius:18px}table{width:100%;min-width:560px}th,td{padding:14px;border-bottom:1px solid #0000001a;vertical-align:top}svg.ic{width:36px;height:36px;margin-bottom:8px}.logos{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.logos img{height:56px}.logos span{border:1px dashed;border-radius:8px;padding:10px;font-size:12px}</style><style>.img-a.photo-empty,.ph.photo-empty{position:relative}.photo-empty::after{content:"Nama file: " attr(data-filename);position:absolute;right:10px;bottom:10px;z-index:3;padding:5px 10px;border-radius:999px;background:rgba(15,23,42,.82);color:#fff;font:600 12px/1.4 "Nunito Sans",sans-serif;pointer-events:none}</style><style>
+.print-shell{min-height:100vh;padding:0;background:#fff}
+#scrollTop{display:none!important}
+.print-controls{display:none!important}
+.print-document{display:block;width:210mm;max-width:100%;margin:0 auto}
+.print-page{display:flex;flex-direction:column;width:210mm;max-width:100%;height:297mm;min-height:297mm;box-sizing:border-box;margin:0;padding:10mm 14mm;background:#fff;box-shadow:none;overflow:hidden;font-size:10pt;line-height:1.45}
+.print-page .container{width:100%;max-width:100%}
+.print-page section{padding:14px 0!important}
+.print-page-header,.preview-page-header{margin:0 0 8mm;padding:0 0 12px;border-bottom:1px solid #cbd5e1}
+.print-brand{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.print-brand strong{display:block;color:#0f7a37;font:700 15px/1.2 'Poppins',sans-serif}
+.print-brand span{display:block;margin-top:4px;color:#5b6b7c;font-size:9px}
+.print-logos{display:flex;align-items:center;justify-content:center;gap:9px}
+.print-logos img{display:block;width:auto;max-width:78px;height:auto;max-height:14mm;object-fit:contain}
+.print-page-footer,.preview-page-footer{margin-top:auto;padding:5px 0 0;border-top:1px solid #94a3b8;background:#fff;color:#111;text-align:center}
+.preview-page-footer p,.print-page-footer p{margin:4px 0;font-size:11px}
+.print-toc{position:static!important;display:block!important;margin:0 0 12px;padding:10px 12px;background:#fff;border:1px solid #dbe3ec;border-radius:0}
+.print-toc h2{margin:2px 0 6px;font:700 14px/1.3 'Poppins',sans-serif;color:#0f172a}
+.print-toc ol{display:grid;grid-template-columns:1fr;gap:3px;margin:0;padding-left:22px}
+.print-toc li,.print-toc a{font-size:10px}
+.print-toc li{padding-left:2px;color:#16a34a}
+.print-toc a{color:#0f172a;text-decoration:none}
+.print-page .hero{padding:18px 0!important;background:#fff!important}
+.print-page .hero-title{font-size:28pt!important;line-height:1.1!important}
+.print-page .hero-media-frame{box-shadow:none!important;border-radius:10px!important}
+.print-page .contact-card,.print-page .cause-card,.print-page .box,.print-page .cta-banner{box-shadow:none!important}
+.print-page .stats-band{background:#f1f5f9!important;color:#111!important;border:1px solid #cbd5e1;border-radius:10px!important}
+.print-page .stat-item,.print-page .stat-num,.print-page .stat-label{color:#111!important}
+.print-page .scroll{overflow:visible!important}
+.print-page .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.print-page table{width:100%!important;min-width:0!important;font-size:9pt}
+.print-page th,.print-page td{padding:6px;border-color:#aaa}
+.print-page figure,.print-page .cause-card,.print-page .box,.print-page .about-collage,.print-page .hiw-step,.print-page tr,.print-page .hero-media-frame,.print-page .stats-band{break-inside:avoid;page-break-inside:avoid}
+.print-page section h2{break-after:avoid-page}
+.print-page .eyebrow{background:#fff!important;color:#111!important;border:1px solid #aaa}
+.print-page [data-aos]{opacity:1!important;transform:none!important;visibility:visible!important}
+.print-page-header{margin-bottom:5mm!important;padding-bottom:8px!important}
+.preview-page-header{margin-bottom:4mm!important;padding-bottom:8px!important}
+.print-page-footer,.preview-page-footer{font-size:8pt!important}
+.print-page .hero{padding:8px 0 6px!important}
+.print-page .hero-title{font-size:22pt!important;line-height:1.02!important;margin-top:6px!important}
+.print-page .hero-lead{font-size:8.5pt!important;line-height:1.35!important;margin-top:8px!important}
+.print-page .hero-media-frame{height:58mm!important;max-height:58mm!important}
+.print-page .logos{margin-top:8px!important;gap:8px!important}
+.print-page .logos img{height:34px!important}
+.print-page .g-5{--bs-gutter-x:14px!important;--bs-gutter-y:14px!important}
+.print-page .position-relative{position:relative}
+.print-page .mt-4{margin-top:6px!important}
+.print-page .small{font-size:8pt!important;line-height:1.35!important}
+.print-page .row{display:flex;flex-wrap:wrap}
+.print-page .col-lg-6{flex:0 0 50%;max-width:50%}
+.print-page .col-lg-4{flex:0 0 33.333333%;max-width:33.333333%}
+.print-page .col-md-3{flex:0 0 25%;max-width:25%}
+.print-page .col-md-6{flex:0 0 50%;max-width:50%}
+.print-page .col-md{flex:1 1 0%;max-width:100%}
+.print-page .grid.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.print-page .grid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.print-page .grid.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.print-page .grid{gap:8px!important}
+.print-page #causes .col-md-6{flex:0 0 33.333333%;max-width:33.333333%}
+.print-page .g-4{--bs-gutter-x:12px!important;--bs-gutter-y:12px!important}
+.print-page .cause-card{border:1px solid #e2e8f0}
+.print-page .cause-tag{font-size:8pt!important}
+.print-page .cause-body h5{font-size:10pt!important;margin-bottom:5px!important}
+.print-page .cause-body p,.print-page .cause-meta{font-size:8pt!important}
+.print-page .box{padding:10px!important;border:1px solid #e2e8f0;border-radius:8px!important}
+.print-page .box h3{font-size:11pt;line-height:1.25;margin:0 0 6px}
+.print-page .bar{grid-template-columns:44% 1fr 34px!important;gap:5px!important;font-size:8pt!important;margin-bottom:5px!important}
+.print-page .section-title{font-size:20pt!important;line-height:1.2!important}
+.print-page .section-sub{font-size:9pt!important;line-height:1.4!important}
+.print-page .mb-5{margin-bottom:10px!important}
+.print-page .mt-4{margin-top:8px!important}
+.print-page .cause-img{aspect-ratio:16/8}
+.print-page .cause-body{padding:8px!important}
+.print-page .cause-body p{margin-bottom:5px!important}
+.print-page .ph{aspect-ratio:16/10!important}
+.print-page .cover{aspect-ratio:3/4!important}
+.print-page figure{margin:0!important}
+.print-page figcaption{font-size:8pt!important;margin-top:4px!important}
+.print-page .hero-media-frame{height:58mm!important;max-height:58mm!important;aspect-ratio:auto!important}
+.print-page .float-card{display:none!important}
+.print-page .stats-band{padding:8px!important}
+.print-page .stat-num{font-size:18pt!important}
+.print-page .stat-label{font-size:8pt!important}
+.print-page .hiw-num{width:46px!important;height:46px!important;font-size:12pt!important;margin:0 auto 5px!important}
+.print-page .hiw-step h6{font-size:8pt!important;line-height:1.25!important}
+.print-page .hiw-wrap{margin-bottom:8px!important}
+.print-page .scroll{border:1px solid #dbe3ec;border-radius:6px!important}
+.print-page #luaran .cover{aspect-ratio:16/10!important}
+.print-page #luaran .cover img{object-fit:contain}
+@media print{
+  @page{size:A4 portrait;margin:0}
+  html,body{background:#fff!important;color:#111!important;overflow:visible!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body.print-shell{min-height:0;margin:0;padding:0;background:#fff!important}
+  body{font-size:10pt;line-height:1.45}
+  .print-document{width:auto;max-width:none}
+  .print-page{display:flex;width:210mm;max-width:210mm;height:297mm;min-height:297mm;margin:0 auto;padding:10mm 14mm;background:#fff;box-shadow:none;overflow:hidden;break-after:page;page-break-after:always}
+  .print-page .row{display:flex;flex-wrap:wrap}
+  .print-page .col-lg-6{flex:0 0 50%;max-width:50%}
+  .print-page .col-lg-4{flex:0 0 33.333333%;max-width:33.333333%}
+  .print-page .col-md-3{flex:0 0 25%;max-width:25%}
+  .print-page .col-md-6{flex:0 0 50%;max-width:50%}
+  .print-page .col-md{flex:1 1 0%;max-width:100%}
+  .print-page .grid.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .print-page .grid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .print-page .grid.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .print-page .grid{gap:8px!important}
+  .print-page .box{padding:10px!important;border-radius:8px!important}
+  .print-page .hero-media-frame{height:72mm;max-height:72mm;aspect-ratio:auto!important}
+  .print-page .float-card{display:none!important}
+  .print-page .cause-img{aspect-ratio:16/8}
+  .print-page .cause-body{padding:8px!important}
+  .print-page .ph{aspect-ratio:16/10!important}
+  .print-page .cover{aspect-ratio:3/4!important}
+  .print-page figure{margin:0!important}
+  .print-page .mb-5{margin-bottom:10px!important}
+  .print-page .section-pad{padding:8px 0!important}
+  .print-page .section-title{font-size:20pt!important;line-height:1.2!important}
+  .print-page .section-sub{font-size:9pt!important}
+  .print-page .stats-band{padding:8px!important}
+  .print-page .stat-num{font-size:18pt!important}
+  .print-page .stat-label{font-size:8pt!important}
+  .print-page .hiw-num{width:46px!important;height:46px!important;font-size:12pt!important;margin:0 auto 5px!important}
+  .print-page .hiw-step h6{font-size:8pt!important}
+  .print-page:last-child{break-after:auto;page-break-after:auto}
+  .print-page .container{width:100%;max-width:100%}
+  [data-aos]{opacity:1!important;transform:none!important;visibility:visible!important}
+  #preloader,#scrollTop,.print-controls,.hero-glow,.blob,.float-card,.btn-hw-primary,.btn-hw-outline{display:none!important}
+  .hero{padding:8px 0 6px!important;background:#fff!important}
+  .hero-title{font-size:22pt!important;line-height:1.02!important}
+  .hero-media-frame{height:58mm!important;max-height:58mm!important;box-shadow:none!important;border-radius:10px!important}
+  .section-pad{padding:14px 0!important}
+  .contact-card,.cause-card,.box,.cta-banner{box-shadow:none!important}
+  .stats-band{background:#f1f5f9!important;color:#111!important;border:1px solid #cbd5e1;border-radius:10px!important}
+  .stat-item,.stat-num,.stat-label{color:#111!important}
+  .scroll{overflow:visible!important}
+  table{width:100%!important;min-width:0!important;font-size:9pt}
+  th,td{padding:6px;border-color:#aaa}
+  figure,.cause-card,.box,.about-collage,.hiw-step,tr,.hero-media-frame,.stats-band{break-inside:avoid;page-break-inside:avoid}
+  section h2{break-after:avoid-page}
+  .eyebrow{background:#fff!important;color:#111!important;border:1px solid #aaa}
+  .print-page-footer{background:#fff!important;color:#111!important}
+  .print-page-footer p{margin:4px 0!important;font-size:11px}
+  footer p,.footer-hw p{color:#111!important}
+}
+</style></head>
+<body class="print-shell">
+
+<!-- ============================================
+     PRELOADER
+============================================ -->
+<div id="preloader" aria-hidden="true">
+  <div class="preload-ring"><i class="bi bi-heart-fill preload-heart"></i></div>
+  <div class="preload-text">MEMUAT&hellip;</div>
+</div>
+
+<!-- ============================================
+     NAVBAR
+============================================ -->
+<svg width="0" height="0" style="position:absolute"><symbol id="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C3 9 10 3 21 3c0 11-6 18-17 17zM4 20 15 9M9 15H15M9 15V9"/></symbol><symbol id="recycle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l3-5h2l3 5M17 10l4 7-2 3h-5M10 20H5l-2-3 4-7M16 18l-2 2 2 2M5 11l2-1 1 3M14 8h2V5"/></symbol><symbol id="bin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol><symbol id="home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></symbol><symbol id="people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 20c0-8 12-8 12 0M16 14c4 0 5 3 5 6"/></symbol><symbol id="worship" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V11c0-4 7-4 7-8 0 4 7 4 7 8v10M3 21h18M10 21v-4a2 2 0 014 0v4"/></symbol><symbol id="book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zv14"/></symbol><symbol id="campus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 12v5c3 3 9 3 12 0v-5M22 9v7"/></symbol><symbol id="larva" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="15" r="3"/><circle cx="11" cy="13" r="3.5"/><circle cx="17" cy="11" r="4"/><path d="M19 8l2-3M16 7V4"/></symbol><symbol id="chicken" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9c2 0 4 2 6 2 3 0 3-6 6-6a3 3 0 013 3l2 1-2 1c0 6-3 9-8 9s-7-4-7-10zM10 19v3M14 19v3"/></symbol><symbol id="egg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 0 7 7 7 11a7 7 0 01-14 0c0-4 3-11 7-11z"/></symbol><symbol id="sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9M12 13c-6 0-8-3-8-7 5 0 8 2 8 7zM12 11c0-5 3-7 8-7 0 5-3 7-8 7zM5 21h14"/></symbol></svg><header class="print-page-header">
+  <div class="print-brand"><div><strong>Lingkar Lestari</strong><span>Penelitian Ekonomi Sirkular · 2026</span></div>
+    <div class="print-logos"><img src="foto/logo-uin.png" alt="Logo UIN Raden Mas Said Surakarta"><img src="foto/logo-kemenag.png" alt="Logo Kementerian Agama"><img src="foto/logo-lpdp.png" alt="Logo LPDP"></div>
+  </div>
+</header>
+<div class="container print-toolbar d-flex flex-wrap justify-content-end gap-3">
+  <a class="btn-hw-outline" href="index.html"><i class="bi bi-arrow-left"></i> Kembali</a>
+  <button class="btn-hw-primary" type="button" onclick="window.print()"><i class="bi bi-printer"></i> Cetak halaman</button>
+</div>
+<nav class="print-toc" id="mainNav" aria-label="Daftar isi">
+  <h2>Daftar Isi</h2>
+  <ol>
+    <li><a href="#ringkasan">Ringkasan penelitian</a></li>
+    <li><a href="#impact">Capaian utama</a></li>
+    <li><a href="#about">Tentang penelitian</a></li>
+    <li><a href="#causes">Praktik baik</a></li>
+    <li><a href="#survei">Hasil survei</a></li>
+    <li><a href="#how">Kandang BSFL</a></li>
+    <li><a href="#fgd">Hasil FGD</a></li>
+    <li><a href="#kerjasama">Kerja sama</a></li>
+    <li><a href="#luaran">Buku terbit</a></li>
+    <li><a href="#haki">HAKI</a></li>
+    <li><a href="#publikasi">Publikasi</a></li>
+    <li><a href="#cta">Penutup</a></li>
+  </ol>
+</nav>
+
+<header class="hero" id="ringkasan"><div class="hero-glow"></div><span class="blob blob-1"></span><span class="blob blob-2"></span><span class="blob blob-3"></span>
+<div class="container position-relative"><div class="row align-items-center g-5"><div class="col-lg-6" data-aos="fade-right">
+<span class="eyebrow"><i class="bi bi-stars"></i> Penelitian ekonomi sirkular</span>
+<h1 class="hero-title mt-4">Sampah hari ini, berkah keluarga esok hari.</h1><p class="hero-lead mt-4"><strong>Implementation Sustainable Performance of A Circular Economy Toward Environment, in Indonesia: Synergistic Relationship Between Financial and Social</strong></p><p class="small text-muted">Tim Peneliti UIN Raden Mas Said Surakarta, Program MoRA The AIR Funds (LPDP), Tahun 2026</p>
+<div class="logos mt-4"><img src="foto/logo-uin.png" alt="Logo UIN Surakarta" onerror="this.outerHTML='<span>Logo UIN Surakarta</span>'"><img src="foto/logo-kemenag.png" alt="Logo Kemenag" onerror="this.outerHTML='<span>Logo Kemenag</span>'"><img src="foto/logo-lpdp.png" alt="Logo LPDP" onerror="this.outerHTML='<span>Logo LPDP</span>'"></div></div>
+<div class="col-lg-6" data-aos="fade-left"><div class="hero-media"><div class="hero-media-frame"><img src="foto/foto-utama.jpg" alt="Kegiatan penelitian" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div>
+<div class="float-card float-card-1"><span class="fc-icon"><i class="bi bi-house-heart-fill"></i></span><div><div class="fc-val">400</div><div class="fc-label">Rumah tangga disurvei</div></div></div>
+<div class="float-card float-card-2"><span class="fc-icon"><i class="bi bi-recycle"></i></span><div><div class="fc-val">62%</div><div class="fc-label">Sampah ke TPA berkurang</div></div></div></div></div></div></div></header>
+
+<section class="section-pad pt-0" id="impact"><div class="container"><div class="stats-band" data-aos="zoom-in"><div class="row g-0"><div class="col-6 col-md-3 stat-item"><div class="stat-num"><span class="counter" data-target="12">0</span></div><div class="stat-label">Lokasi perumahan</div></div><div class="col-6 col-md-3 stat-item"><div class="stat-num"><span class="counter" data-target="40">0</span></div><div class="stat-label">Pengguna kandang BSFL</div></div><div class="col-6 col-md-3 stat-item"><div class="stat-num"><span class="counter" data-target="3">0</span></div><div class="stat-label">Kegiatan FGD</div></div><div class="col-6 col-md-3 stat-item"><div class="stat-num"><span class="counter" data-target="27">0</span>%</div><div class="stat-label">Hemat biaya pakan</div></div></div></div></div></section>
+<section class="section-pad" id="about"><div class="container contact-card about-card"><div class="row align-items-center g-5"><div class="col-lg-6"><div class="about-collage"><div class="img-a"><img src="foto/foto-06.jpg" alt="Survei warga" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><div class="img-b"><img src="foto/foto-19.jpg" alt="Kandang terintegrasi" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div></div></div>
+<div class="col-lg-6"><span class="eyebrow">Tentang penelitian</span><h2 class="section-title mt-3 mb-3">Sinergi lingkungan, finansial, dan sosial</h2><p class="section-sub">Sampah organik rumah tangga diolah larva BSF, dimanfaatkan untuk unggas, lalu kembali ke kebun. Sampah berkurang, pengeluaran keluarga lebih hemat, dan gotong royong warga menguat.</p></div></div></div></section>
+<section class="section-pad bg-white" id="causes"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Praktik baik</span><h2 class="section-title mt-3">Lima tingkatan, satu gerakan</h2></div><div class="row g-4 justify-content-center"><div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="cause-card"><div class="cause-img"><img src="foto/foto-01.jpg" alt="Perumahan" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"><span class="cause-tag">Perumahan</span></div><div class="cause-body"><h5 class="font-display fw-bold">12 lokasi</h5><p class="text-muted small">Pilah dari dapur, bank sampah RT, komposter komunal, jadwal setor mingguan</p><p class="small mb-2"><b>Pelaku:</b> Ibu rumah tangga, pengurus RT</p><div class="cause-meta"><span class="raised">Residu ke TPS turun 30%</span></div></div></div></div><div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="cause-card"><div class="cause-img"><img src="foto/foto-02.jpg" alt="Komunitas" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"><span class="cause-tag">Komunitas</span></div><div class="cause-body"><h5 class="font-display fw-bold">8 kelompok</h5><p class="text-muted small">Sedekah sampah, kerajinan daur ulang, budidaya maggot, pelatihan warga</p><p class="small mb-2"><b>Pelaku:</b> PKK, karang taruna</p><div class="cause-meta"><span class="raised">Kas kelompok bertambah</span></div></div></div></div><div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="cause-card"><div class="cause-img"><img src="foto/foto-03.jpg" alt="Rumah ibadah" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"><span class="cause-tag">Rumah ibadah</span></div><div class="cause-body"><h5 class="font-display fw-bold">6 tempat</h5><p class="text-muted small">Kotak sedekah sampah, daur ulang air wudu, kajian lingkungan, kegiatan minim plastik</p><p class="small mb-2"><b>Pelaku:</b> Takmir, jemaah, pengurus</p><div class="cause-meta"><span class="raised">Hemat air 20%</span></div></div></div></div><div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="cause-card"><div class="cause-img"><img src="foto/foto-04.jpg" alt="Pesantren" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"><span class="cause-tag">Pesantren</span></div><div class="cause-body"><h5 class="font-display fw-bold">4 lokasi</h5><p class="text-muted small">Sisa dapur jadi pakan maggot, kompos untuk kebun santri, piket pilah, kantin isi ulang</p><p class="small mb-2"><b>Pelaku:</b> Santri, ustaz, pengelola dapur</p><div class="cause-meta"><span class="raised">Biaya pakan dan pupuk berkurang</span></div></div></div></div><div class="col-md-6 col-lg-4" data-aos="fade-up"><div class="cause-card"><div class="cause-img"><img src="foto/foto-05.jpg" alt="Perguruan tinggi" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"><span class="cause-tag">Perguruan tinggi</span></div><div class="cause-body"><h5 class="font-display fw-bold">3 kampus</h5><p class="text-muted small">Titik pilah, air minum isi ulang, pengurangan kertas, riset dan KKN tematik</p><p class="small mb-2"><b>Pelaku:</b> Dosen, mahasiswa, tendik</p><div class="cause-meta"><span class="raised">Plastik sekali pakai turun 25%</span></div></div></div></div></div></div></section>
+<section class="section-pad " id="survei"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Hasil survei</span><h2 class="section-title mt-3">Potret pemilahan sampah rumah tangga</h2></div><p style="margin-bottom:2mm">Survei dummy: 400 rumah tangga, 4 kecamatan, wawancara terstruktur, Maret–April 2026.</p><div class="grid c2"><div class="box"><h3>Perilaku memilah</h3><div class="bar">Selalu memilah<i style="--v:21%"></i>21%</div><div class="bar">Kadang-kadang<i style="--v:44%"></i>44%</div><div class="bar">Tidak memilah<i style="--v:35%"></i>35%</div></div><div class="box"><h3>Komposisi sampah harian</h3><div class="bar">Organik<i style="--v:58%"></i>58%</div><div class="bar">Plastik<i style="--v:19%"></i>19%</div><div class="bar">Kertas<i style="--v:11%"></i>11%</div><div class="bar">Lainnya<i style="--v:12%"></i>12%</div></div><div class="box"><h3>Penanganan sampah saat ini</h3><div class="bar">Diangkut petugas<i style="--v:54%"></i>54%</div><div class="bar">Dibakar<i style="--v:22%"></i>22%</div><div class="bar">Disetor/dijual<i style="--v:15%"></i>15%</div><div class="bar">Dikompos/pakan<i style="--v:9%"></i>9%</div></div><div class="box"><h3>Hambatan memilah (boleh lebih dari satu)</h3><div class="bar">Tak ada tempat pilah<i style="--v:48%"></i>48%</div><div class="bar">Tak sempat<i style="--v:37%"></i>37%</div><div class="bar">Belum tahu cara<i style="--v:31%"></i>31%</div><div class="bar">Dicampur petugas<i style="--v:29%"></i>29%</div></div></div><p class="mt"><b>Temuan:</b> porsi organik terbesar, sehingga pengolahan di sumber paling berpeluang mengurangi beban TPA.</p><div class="grid c3 mt"><figure><div class="ph"><img src="foto/foto-18.jpg" alt="Pengisian kuesioner" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Pengisian kuesioner</figcaption></figure><figure><div class="ph"><img src="foto/foto-07.jpg" alt="Penimbangan sampah" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Penimbangan sampah</figcaption></figure><figure><div class="ph"><img src="foto/foto-08.jpg" alt="Wadah pilah warga" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Wadah pilah warga</figcaption></figure></div></div></section>
+<section class="section-pad bg-white" id="how"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Hasil kuesioner</span><h2 class="section-title mt-3">Kandang terintegrasi unggas dan BSFL</h2></div><div class="hiw-wrap mb-5"><div class="row g-4 justify-content-center"><div class="col-6 col-md hiw-step"><div class="hiw-num">1</div><h6 class="fw-bold">Sisa dapur organik</h6></div><div class="col-6 col-md hiw-step"><div class="hiw-num">2</div><h6 class="fw-bold">Biokonversi larva BSF</h6></div><div class="col-6 col-md hiw-step"><div class="hiw-num">3</div><h6 class="fw-bold">Maggot untuk pakan unggas</h6></div><div class="col-6 col-md hiw-step"><div class="hiw-num">4</div><h6 class="fw-bold">Telur dan daging</h6></div><div class="col-6 col-md hiw-step"><div class="hiw-num">5</div><h6 class="fw-bold">Kasgot dan kotoran jadi pupuk kebun</h6></div></div></div><div class="grid c4 mt" style="text-align:center"><div class="box"><span class="big">1,8 kg</span>organik terolah per hari</div><div class="box"><span class="big">27%</span>hemat biaya pakan</div><div class="box"><span class="big">Rp185 rb</span>manfaat ekonomi per bulan</div><div class="box"><span class="big">62%</span>sampah ke TPA berkurang</div></div><div class="grid c2 mt"><div class="box"><h3>Penilaian</h3><div class="bar">Mudah dioperasikan<i style="--v:78%"></i>78%</div><div class="bar">Bau terkendali<i style="--v:70%"></i>70%</div><div class="bar">Lingkungan bersih<i style="--v:90%"></i>90%</div><div class="bar">Ingin melanjutkan<i style="--v:85%"></i>85%</div></div><div class="box"><h3>Catatan dari pengguna</h3><ul><li>Perawatan sekitar 20 menit per hari</li><li>Kendala: hama, kelembapan, pasokan bibit</li><li>Butuh pendampingan 1–2 bulan pertama</li><li>Telur dipakai keluarga atau dijual</li></ul></div></div><div class="grid c3 mt"><figure><div class="ph"><img src="foto/foto-09.jpg" alt="Kandang terintegrasi" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Kandang terintegrasi</figcaption></figure><figure><div class="ph"><img src="foto/foto-10.jpg" alt="Larva BSF" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Larva BSF</figcaption></figure><figure><div class="ph"><img src="foto/foto-11.jpg" alt="Panen telur" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Panen telur</figcaption></figure></div></div></section>
+<section class="section-pad " id="fgd"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">FOCUS GROUP DISCUSSION</span><h2 class="section-title mt-3">Hasil Diskusi</h2></div><div class="grid c3"><div class="box"><h3>FGD 1: Warga dan komunitas</h3><ul><li>20 peserta, Mei 2026</li><li>Temuan: sarana pilah mahal, partisipasi belum merata</li><li>Rekomendasi: insentif dan kader tiap RT</li></ul></div><div class="box"><h3>FGD 2: Tokoh agama dan pesantren</h3><ul><li>18 peserta, Juni 2026</li><li>Temuan: pesan keagamaan efektif mengajak warga</li><li>Rekomendasi: materi khutbah dan pesantren percontohan</li></ul></div><div class="box"><h3>FGD 3: Pemerintah, akademisi, usaha</h3><ul><li>22 peserta, Juli 2026</li><li>Temuan: regulasi dan pasar maggot belum kuat</li><li>Rekomendasi: aturan desa, pendampingan, kemitraan pasar</li></ul></div></div><div class="grid c3 mt"><figure><div class="ph"><img src="foto/foto-12.jpg" alt="Dokumentasi FGD 1" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Dokumentasi FGD 1</figcaption></figure><figure><div class="ph"><img src="foto/foto-13.jpg" alt="Dokumentasi FGD 2" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Dokumentasi FGD 2</figcaption></figure><figure><div class="ph"><img src="foto/foto-14.jpg" alt="Dokumentasi FGD 3" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Dokumentasi FGD 3</figcaption></figure></div></div></section>
+<section class="section-pad bg-white" id="kerjasama"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Kolaborasi</span><h2 class="section-title mt-3">Kerja sama tim peneliti</h2></div><div class="scroll"><table><tr><th>Mitra</th><th>Bentuk kerja sama</th><th>Luaran</th></tr><tr><td>Dinas Lingkungan Hidup Kab. A</td><td>Data persampahan dan sosialisasi</td><td>Rekomendasi kebijakan</td></tr><tr><td>Pemerintah Desa B</td><td>Lokasi percontohan dan pembinaan kader</td><td>10 kandang percontohan</td></tr><tr><td>Pondok Pesantren C</td><td>Penerapan eco-pesantren</td><td>Modul santri</td></tr><tr><td>Universitas Mitra D</td><td>Riset dan publikasi bersama</td><td>Artikel ilmiah</td></tr><tr><td>Bank Sampah E</td><td>Pelatihan pilah dan pemasaran</td><td>Jalur jual sampah</td></tr></table></div><div class="grid c3 mt"><figure><div class="ph"><img src="foto/foto-15.jpg" alt="Penandatanganan kerja sama" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Penandatanganan kerja sama</figcaption></figure><figure><div class="ph"><img src="foto/foto-16.jpg" alt="Pelatihan bersama mitra" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Pelatihan bersama mitra</figcaption></figure><figure><div class="ph"><img src="foto/foto-17.jpg" alt="Kunjungan lapangan" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><figcaption>Kunjungan lapangan</figcaption></figure></div></div></section>
+<section class="section-pad " id="luaran"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Luaran</span><h2 class="section-title mt-3">Buku yang telah terbit</h2></div><div class="grid c3"><div class="box"><div class="ph cover"><img src="foto/sampul-1.jpg" alt="Sampul buku 1" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><h3 class="mt">Ekonomi Sirkular Berbasis Keluarga</h3>Konsep, praktik pilah, dan manfaat bagi keluarga.<br>Penerbit Contoh, 2026<br>ISBN 978-000-000-001-0</div><div class="box"><div class="ph cover"><img src="foto/sampul-2.jpg" alt="Sampul buku 2" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><h3 class="mt">Panduan Kandang Unggas–BSFL</h3>Rancang bangun, perawatan, dan hitungan usaha.<br>Penerbit Contoh, 2026<br>ISBN 978-000-000-002-7</div><div class="box"><div class="ph cover"><img src="foto/sampul-3.jpg" alt="Sampul buku 3" onerror="this.parentElement.dataset.filename=this.getAttribute('src').split('/').pop();this.parentElement.classList.add('photo-empty');this.onerror=null;this.src='foto/kosong.svg'"></div><h3 class="mt">Eco-Pesantren dan Masjid Ramah Lingkungan</h3>Praktik baik dan langkah penerapan.<br>Penerbit Contoh, 2026<br>ISBN 978-000-000-003-4</div></div></div></section>
+<section class="section-pad bg-white" id="haki"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Kekayaan intelektual</span><h2 class="section-title mt-3">HAKI yang telah terbit</h2></div><div class="scroll"><table><tr><th>Jenis</th><th>Judul ciptaan</th><th>Nomor</th><th>Terbit</th></tr><tr><td>Buku</td><td>Panduan Kandang Unggas–BSFL</td><td>EC00000000001</td><td>Agu 2026</td></tr><tr><td>Video</td><td>Edukasi Pemilahan Sampah Rumah Tangga</td><td>EC00000000002</td><td>Sep 2026</td></tr><tr><td>Poster</td><td>Alur Ekonomi Sirkular Keluarga</td><td>EC00000000003</td><td>Sep 2026</td></tr><tr><td>Modul</td><td>Eco-Pesantren untuk Santri</td><td>EC00000000004</td><td>Okt 2026</td></tr></table></div></div></section>
+<section class="section-pad " id="publikasi"><div class="container"><div class="text-center mx-auto mb-5" style="max-width:700px" data-aos="fade-up"><span class="eyebrow">Publikasi ilmiah</span><h2 class="section-title mt-3">Artikel yang telah terbit</h2></div><div class="scroll"><table><tr><th>Judul artikel</th><th>Media</th><th>Status</th></tr><tr><td>Household Waste Sorting Behavior and Circular Economy Readiness</td><td>Jurnal Contoh A (Scopus), 2026</td><td>Terbit</td></tr><tr><td>Integrated Poultry–BSFL Housing for Household Organic Waste</td><td>Jurnal Contoh B (Sinta 2), 2026</td><td>Terbit</td></tr><tr><td>Religious Institutions as Drivers of Environmental Practice</td><td>Prosiding Konferensi Contoh, 2026</td><td>Terbit</td></tr><tr><td>Financial and Social Synergy in Household Circular Economy</td><td>Jurnal Contoh C (Sinta 2), 2026</td><td>Terbit</td></tr></table></div></div></section>
+<section class="section-pad" id="cta"><div class="container"><div class="cta-banner"><i class="bi bi-recycle" style="font-size:2.4rem"></i><h2 class="mt-3">Mulai dari dapur sendiri, pilah sampah hari ini.</h2><p class="mb-0">Bersama keluarga, komunitas, dan lembaga.</p></div></div></section>
+<footer class="footer-hw print-page-footer"><div class="container text-center"><p class="small mb-0">Lingkar Lestari · UIN Raden Mas Said Surakarta · Program MoRA The AIR Funds (LPDP)</p></div></footer>
+<div id="scrollTop" role="button" aria-label="Scroll to top" tabindex="0">
+  <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"></circle><circle class="progress" cx="26" cy="26" r="23"></circle></svg>
+  <i class="bi bi-arrow-up"></i>
+</div>
+<script src="assets/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>window.AOS=window.AOS||{init:function(){},refresh:function(){}};</script><script>document.querySelectorAll('.counter[data-target]').forEach(function(counter){counter.classList.remove('counter');counter.classList.add('counter-static');});</script><script src="assets/script.js"></script>
+<script>
+(function(){
+  var body=document.body;
+  var controls=body.querySelector('.print-toolbar');
+  var symbols=body.querySelector('svg[width="0"]');
+  var header=body.querySelector('.print-page-header');
+  var footer=body.querySelector('.print-page-footer');
+  function makeContinuation(source){
+    var section=document.createElement('section');
+    section.className=source.className;
+    var container=document.createElement('div');
+    container.className='container';
+    section.appendChild(container);
+    return {section:section,container:container};
+  }
+  var causes=body.querySelector('#causes');
+  var causesRow=causes.querySelector('.row');
+  var causesContinuation=makeContinuation(causes);
+  var causeCards=Array.prototype.slice.call(causesRow.children);
+  if(causeCards.length>3){
+    var remainingCauses=causesRow.cloneNode(false);
+    causeCards.slice(3).forEach(function(card){remainingCauses.appendChild(card);});
+    causesContinuation.container.appendChild(remainingCauses);
+  }
+  var survey=body.querySelector('#survei');
+  var surveyPhotos=survey.querySelector('.grid.c3');
+  var surveyFinding=survey.querySelector('p.mt');
+  var surveyContinuation=makeContinuation(survey);
+  if(surveyFinding) surveyContinuation.container.appendChild(surveyFinding);
+  if(surveyPhotos) surveyContinuation.container.appendChild(surveyPhotos);
+  var how=body.querySelector('#how');
+  var howEvaluation=how.querySelector('.grid.c2');
+  var howPhotos=how.querySelector('.grid.c3');
+  var howContinuation=makeContinuation(how);
+  if(howEvaluation) howContinuation.container.appendChild(howEvaluation);
+  var howPhotosContinuation=makeContinuation(how);
+  if(howPhotos) howPhotosContinuation.container.appendChild(howPhotos);
+  var fgd=body.querySelector('#fgd');
+  var fgdPhotos=fgd.querySelector('.grid.c3.mt');
+  var fgdContinuation=makeContinuation(fgd);
+  if(fgdPhotos) fgdContinuation.container.appendChild(fgdPhotos);
+  var collaboration=body.querySelector('#kerjasama');
+  var collaborationPhotos=collaboration.querySelector('.grid.c3.mt');
+  var collaborationContinuation=makeContinuation(collaboration);
+  if(collaborationPhotos) collaborationContinuation.container.appendChild(collaborationPhotos);
+  var pages=[
+    ['.print-page-header','#mainNav'],
+    ['header.hero','#impact','#about'],
+    ['#causes',causesContinuation.section],
+    ['#survei',surveyContinuation.section],
+    ['#how',howContinuation.section,howPhotosContinuation.section],
+    ['#fgd',fgdContinuation.section],
+    ['#kerjasama',collaborationContinuation.section],
+    ['#luaran','#haki','#publikasi'],
+    ['#cta','.print-page-footer']
+  ];
+  var documentPages=document.createElement('main');
+  documentPages.className='print-document';
+  controls.className='print-controls';
+  symbols.insertAdjacentElement('afterend',controls);
+  pages.forEach(function(selectors,index){
+    var page=document.createElement('div');
+    page.className='print-page';
+    if(index>0){
+      var pageHeader=header.cloneNode(true);
+      pageHeader.classList.remove('print-page-header');
+      pageHeader.classList.add('preview-page-header');
+      page.appendChild(pageHeader);
+    }
+    selectors.forEach(function(selector){
+      var element=typeof selector==='string'?body.querySelector(selector):selector;
+      if(element) page.appendChild(element);
+    });
+    if(index<pages.length-1){
+      var pageFooter=footer.cloneNode(true);
+      pageFooter.classList.remove('print-page-footer','footer-hw');
+      pageFooter.classList.add('preview-page-footer');
+      page.appendChild(pageFooter);
+    }
+    documentPages.appendChild(page);
+  });
+  controls.insertAdjacentElement('afterend',documentPages);
+  window.scrollTo(0,0);
+})();
+function showPrintCounters(){
+  document.querySelectorAll('.counter-static[data-target]').forEach(function(counter){
+    counter.textContent=counter.dataset.target;
+  });
+}
+showPrintCounters();
+window.addEventListener('beforeprint',showPrintCounters);
+</script>
+
+</body></html>
