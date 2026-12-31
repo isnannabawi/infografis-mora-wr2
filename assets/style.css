@@ -2421,3 +2421,42 @@ img {
 .blog-card .bc-link i {
   transition: transform 0.2s;
 }
+.fgd-list {
+  display: grid;
+  gap: 16px;
+}
+.fgd-row {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  grid-template-areas: "photo content";
+  gap: 16px;
+  align-items: stretch;
+}
+.fgd-content.box {
+  grid-area: content;
+  min-width: 0;
+}
+.fgd-content ul {
+  margin-bottom: 0;
+}
+.fgd-photo {
+  grid-area: photo;
+  margin: 0;
+  min-width: 0;
+}
+.fgd-photo .ph {
+  height: 100%;
+  min-height: 180px;
+  aspect-ratio: auto;
+}
+@media (max-width: 767.98px) {
+  .fgd-row {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "photo"
+      "content";
+  }
+  .fgd-photo .ph {
+    min-height: 220px;
+  }
+}
